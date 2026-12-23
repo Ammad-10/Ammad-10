@@ -1,47 +1,29 @@
-### Ammad Ajaz
+# Ammad Ajaz
 
-**Cloud-native data and AI engineer.** I design production data platforms and ML systems across **AWS, GCP, and Azure** — from Terraform and Kubernetes up through PySpark, Airflow, and FastAPI.
+Computer science graduate (University of Lahore, 2026). I work with **language models** and the **data pipelines** behind them.
 
-I help teams turn raw data into reliable, queryable assets and ship ML features that survive real load. Currently **available for freelance and contract work**.
+## Projects
 
----
-
-#### Featured projects
-
-| Project | What it does | Tech |
+| Project | What it does | Built with |
 |---|---|---|
-| **[AWS Production Data Platform](https://github.com/Ammad-10/aws-production-data-platform)** | Production-grade AWS data platform on EKS — bronze/silver/gold lake, EMR-on-EKS for Spark, Airflow on Kubernetes, CI/CD, and AI-driven monitoring. One-command deployment with IRSA auth. | Terraform · Kubernetes · EMR · Airflow · Spark · Helm |
-| **[Truth-Seeker](https://github.com/Ammad-10/Truth-Seeker)** | End-to-end fake-news detection — DistilBERT fine-tuned with LoRA adapters on AWS SageMaker, served via Flask with a Groq LLM reasoning layer and React frontend. | PyTorch · DistilBERT · LoRA · SageMaker · Flask · React |
-| **[Meta Ads Medallion Pipeline](https://github.com/Ammad-10/meta-ads-medallion-pipeline)** | Production-grade Meta Ads analytics pipeline: Airbyte → S3 Bronze → Apache Hudi Silver → PostgreSQL Gold star schema. Built on PySpark and AWS Glue. | PySpark · Apache Hudi · Airbyte · AWS Glue · PostgreSQL |
-| **[E-commerce Analytics on GCP](https://github.com/Ammad-10/ecommerce-analytics-gcp)** | End-to-end GCP analytics: GCS → BigQuery → dbt staging and marts → Looker Studio. Star-schema modelling of the Olist Brazilian marketplace dataset. | GCP · BigQuery · dbt · Looker Studio |
-| **[Real-Time E-commerce Event Streaming](https://github.com/Ammad-10/real-time-ecommerce-event-streaming-pipeline)** | Kafka + PySpark Structured Streaming pipeline: exactly-once semantics, watermarked windowed aggregations, dual sinks. | Apache Kafka · PySpark · PostgreSQL · Docker |
+| **TruthSeeker** (final year team project, private repo) | Detects fake news in article-style text. A fine-tuned DistilBERT model is combined with LLM reasoning, and unclear cases are marked "needs review". The model reached 98.0% accuracy on its test set. | PyTorch, DistilBERT, LoRA, AWS SageMaker, Flask, React |
+| **[Sentiment Trading Bot](https://github.com/Ammad-10/Sentiment-Trading-Bot)** | Reads crypto posts, scores them from fear to greed with a finance language model, and trades on test accounts only. | FinTwitBERT, FastAPI, PostgreSQL, React |
+| **[AWS Data Platform](https://github.com/Ammad-10/aws-production-data-platform)** | Runs Spark and Airflow on Kubernetes from one deploy command, with AI monitoring that explains failures in Slack. | Terraform, EKS, EMR, Airflow, Llama 3.3 70B |
+| **[Real-Time Event Streaming](https://github.com/Ammad-10/real-time-ecommerce-event-streaming-pipeline)** | Processes live simulated shop events with time-window summaries and handling for late data. | Kafka, PySpark, PostgreSQL, Docker |
+| **[Meta Ads Pipeline](https://github.com/Ammad-10/meta-ads-medallion-pipeline)** | Turns raw ad data into a clean star schema, with deduplication and updates to late records. | PySpark, Apache Hudi, AWS Glue, PostgreSQL |
+| **[E-commerce Analytics on GCP](https://github.com/Ammad-10/ecommerce-analytics-gcp)** | Models the public Olist marketplace dataset into tested tables and a dashboard. | BigQuery, dbt, Looker Studio |
 
----
+**More:** [YouTube trending analytics](https://github.com/Ammad-10/YT_ViralityScore_AWS_Glue-) · [API automation](https://github.com/Ammad-10/python-api-automation) · [Gesture-controlled whiteboard](https://github.com/Ammad-10/mirror-board-vr) · [Micro-finance app prototype](https://github.com/Ammad-10/MicroSecure-AI-Powered-Micro-Finance-Mobile-App)
 
-#### Also on GitHub
+## Skills
 
-- **[MicroSecure](https://github.com/Ammad-10/MicroSecure-AI-Powered-Micro-Finance-Mobile-App)** — Micro-finance mobile app prototype: JWT auth and face-capture pipeline shipped; the planned AI emotion-detection layer is designed to flag coerced transactions. *FastAPI · React Native · PostgreSQL*
-- **[YouTube Virality Analytics](https://github.com/Ammad-10/YT_ViralityScore_AWS_Glue-)** — End-to-end YouTube trending analytics on AWS — S3 + Glue ETL + Data Catalog + Athena + CloudWatch, with a custom virality score in PySpark. *AWS Glue · PySpark · Athena*
-- **[Crypto + News API Automation](https://github.com/Ammad-10/python-api-automation)** — Containerised Python ETL pulling CoinCap, NewsAPI, and Fear & Greed Index into PostgreSQL with Google Sheets reporting and Slack alerts. *Python · Docker · PostgreSQL*
-- **[Mirror Board VR](https://github.com/Ammad-10/mirror-board-vr)** — Gesture-controlled virtual whiteboard powered by MediaPipe ML and OpenCV — webcam becomes a VR-style drawing surface. *Python · MediaPipe · OpenCV*
+- **Language models:** PyTorch, Hugging Face Transformers, LoRA fine-tuning, LLM APIs, SageMaker
+- **Data:** Python, SQL, PySpark, Kafka, Airflow, Apache Hudi, dbt
+- **Databases:** PostgreSQL, MySQL, ClickHouse, BigQuery
+- **Cloud:** AWS, GCP, Docker, Kubernetes, Terraform
 
----
+## Contact
 
-#### Tech I work with
+[ammadajaz10@gmail.com](mailto:ammadajaz10@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ammad-ajaz)
 
-- **Cloud** — AWS · GCP · Azure
-- **Data engineering** — Apache Spark · PySpark · Airflow · dbt · Apache Hudi · BigQuery · EMR · Glue · Airbyte · Kafka
-- **ML / AI** — PyTorch · Hugging Face · LoRA · SageMaker · MediaPipe · OpenCV
-- **Backend** — FastAPI · Flask · Node.js · PostgreSQL · REST
-- **Infrastructure** — Terraform · Kubernetes · Docker · Helm · CI/CD · IRSA
-- **Frontend & mobile** — React · React Native · TypeScript
-
----
-
-#### Contact
-
-- **Email** — [Ammadajaz10@gmail.com](mailto:Ammadajaz10@gmail.com)
-- **LinkedIn** — [linkedin.com/in/ammadajaz](https://linkedin.com/in/ammadajaz)
-- **GitHub** — you're here
-
-If you have a data platform to stand up, a pipeline to harden, or an ML feature to take from notebook to production, send a short brief — I respond within a day.
+Available for freelance data and AI work.
